@@ -34,7 +34,7 @@ flowchart LR
 
 ## Status de Desenvolvimento
 
-- [x] **Fase 1 — Banco de Dados (MySQL 8):** Modelagem relacional (`projects`, `skills`, `experiences`, `case_study_sections`, `project_adrs`, `project_skills`, `analytics_events`), `JOIN`s, agregações, `HAVING`, CTEs, Window Functions e otimização com índices compostos + `EXPLAIN` *(em finalização — faltam Transações ACID)*
+- [x] **Fase 1 — Banco de Dados (MySQL 8):** Modelagem relacional (`projects`, `skills`, `experiences`, `case_study_sections`, `project_adrs`, `project_skills`, `analytics_events`, `contact_messages`, `message_status_history`), `JOIN`s, agregações, `HAVING`, CTEs, Window Functions, índices compostos + `EXPLAIN` e Transações ACID *(100% concluída!)*
 - [ ] **Fase 2 — Backend (Java 21 + Spring Boot):** API REST, Flyway, JPA/DTOs, correção de N+1, `@Transactional`, JWT e Testes Automatizados
 - [ ] **Fase 3 — Frontend (Angular Moderno):** Interface *Engineering Blueprint* (Dark + Bento Grid), Case Studies, `Ctrl+K` e Formulário de Contato
 - [ ] **Fase 4 — Produção:** Painel `/admin`, `OnPush`/`@defer`, Testes no Angular e Orquestração Full-Stack via Docker Compose
